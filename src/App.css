@@ -1,0 +1,17 @@
+/* Basic global reset and dark background */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000; /* Black background like Netflix */
+  color: #fff; /* White text */
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  /* Set minimum height for full screen effect */
+  min-height: 100vh;
+}

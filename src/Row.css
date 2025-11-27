@@ -1,0 +1,81 @@
+.row {
+  margin-left: 20px;
+  color: #fff;
+  padding-top: 20px;
+}
+
+.row h2 {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  margin-left: 30px; 
+}
+
+.row__posters {
+  display: flex;
+  flex-direction: row; 
+  overflow-x: scroll; 
+  overflow-y: hidden; 
+  padding: 20px 0 20px 0;
+  user-select: none; 
+  cursor: grab;
+  margin-left: 30px; 
+}
+
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+
+.row__posterContainer {
+  flex-shrink: 0; 
+  position: relative;
+  margin-right: 15px; 
+  transition: transform 0.4s;
+  
+  display: flex;
+  align-items: flex-end; 
+}
+
+.row__posterContainer:hover {
+  transform: scale(1.05); 
+}
+
+.row__poster {
+  width: 250px; 
+  height: 150px; 
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.row__posters--top10 {
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.row__rankNumber {
+    font-size: 150px;
+    font-weight: 800;
+    color: #333; 
+    line-height: 1; 
+    
+    margin-right: -40px; 
+    z-index: 5;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.row__poster--top10 {
+    height: 300px; 
+    width: 200px; 
+    object-fit: cover;
+}
+
+.row__titleOverlay {
+    position: absolute;
+    bottom: -15px;
+    left: 45px; 
+    color: #fff;
+    font-size: 14px;
+    white-space: nowrap; 
+    z-index: 10;
+}
